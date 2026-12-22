@@ -20,8 +20,8 @@
     "preview": "vite preview --host 127.0.0.1"
   },
   "dependencies": {
-    "@mdit/plugin-katex": "0.25.2",
-    "katex": "0.16.44",
+    "@mdit/plugin-katex": "1.2.1",
+    "katex": "0.19.1",
     "markdown-it": "14.3.1",
     "pdfjs-dist": "5.4.149",
     "react": "19.2.8",
